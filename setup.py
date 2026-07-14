@@ -40,12 +40,12 @@
 from setuptools import setup, find_packages
 
 __plugin_name__ = "ltConfig"
-__author__ = "Ratanak Lun (tweaked settings profile by ambipro/zakkarry and update for Deluge 2.x by mhertz)"
-__author_email__ = "ratanakvlun@gmail.com"
-__version__ = "2.1.0"
+__author__ = "Ratanak Lun / mhertz / ambipro"
+__author_email__ = "ambipro@riseup.net"
+__version__ = "2.1.1"
 __url__ = "https://github.com/zakkarry/deluge-ltconfig"
 __license__ = "GPLv3"
-__description__ = "Modify libtorrent settings"
+__description__ = "Modify libtorrent-rasterbar settings in Deluge 2.x"
 __long_description__ = """"""
 __pkg_data__ = {__plugin_name__.lower(): ["template/*", "data/*"]}
 
